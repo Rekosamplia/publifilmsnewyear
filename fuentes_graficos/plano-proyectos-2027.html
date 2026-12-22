@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- Fuente del hero «plano en blanco · proyectos 2027».
+     Render a PNG 2x (1088×680) con Chrome headless:
+     "Google Chrome" --headless=new --force-device-scale-factor=2 --window-size=544,340 --screenshot=plano.png plano-proyectos-2027.html
+     Fuentes locales: Bricolage Grotesque, Source Code Pro, Caveat. -->
+<style>html,body{margin:0;background:#fff}</style></head><body>
+<svg width="544" height="340" viewBox="0 0 544 340" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <pattern id="minor" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M10 0H0V10" fill="none" stroke="#EEF1F0" stroke-width="0.6"/></pattern>
+  <pattern id="major" width="50" height="50" patternUnits="userSpaceOnUse"><rect width="50" height="50" fill="url(#minor)"/><path d="M50 0H0V50" fill="none" stroke="#DDE3E1" stroke-width="0.8"/></pattern>
+  <filter id="rough" x="-2%" y="-2%" width="104%" height="104%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="2.2"/></filter>
+  <filter id="grunge" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="11" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -4.5 0 0 0 3.9" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in"/></filter>
+</defs>
+
+<!-- papel + retícula -->
+<rect width="544" height="340" fill="#FFFFFF"/>
+<rect x="10" y="10" width="524" height="320" fill="url(#major)"/>
+<rect x="10" y="10" width="524" height="320" fill="none" stroke="#0A0B0A" stroke-width="1.5"/>
+<rect x="14" y="14" width="516" height="312" fill="none" stroke="#0A0B0A" stroke-width="0.5"/>
+
+<!-- cabecera de hoja -->
+<text x="24" y="32" font-family="Source Code Pro" font-weight="700" font-size="8.5" letter-spacing="1.6" fill="#0A0B0A">BOCETOS · PROYECTOS 2027</text>
+<text x="24" y="43" font-family="Source Code Pro" font-weight="500" font-size="7" letter-spacing="1" fill="#6F7270">HOJA EN BLANCO · TODO POR DIBUJAR</text>
+
+<g filter="url(#rough)" fill="none" stroke="#0A0B0A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+
+  <!-- 01 · ROAD SHOW: camión -->
+  <rect x="34" y="88" width="138" height="66" rx="2"/>
+  <path d="M172 104 H200 L216 124 V154 H172 Z"/>
+  <path d="M180 110 H197 L208 124 H180 Z" stroke-width="1"/>
+  <line x1="34" y1="154" x2="216" y2="154"/>
+  <circle cx="62" cy="158" r="11" fill="#fff"/><circle cx="62" cy="158" r="4"/>
+  <circle cx="92" cy="158" r="11" fill="#fff"/><circle cx="92" cy="158" r="4"/>
+  <circle cx="194" cy="158" r="11" fill="#fff"/><circle cx="194" cy="158" r="4"/>
+  <rect x="46" y="98" width="114" height="44" stroke="#0E9A92" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <!-- cota -->
+  <path d="M34 182 H216 M34 177 V187 M216 177 V187" stroke="#6F7270" stroke-width="0.8"/>
+
+  <!-- 02 · ESCENARIO con truss -->
+  <path d="M292 66 H506 M292 78 H506" />
+  <path d="M292 78 L302 66 L312 78 L322 66 L332 78 L342 66 L352 78 L362 66 L372 78 L382 66 L392 78 L402 66 L412 78 L422 66 L432 78 L442 66 L452 78 L462 66 L472 78 L482 66 L492 78 L502 66 L506 72" stroke-width="0.8"/>
+  <path d="M294 78 V172 M304 78 V172 M494 78 V172 M504 78 V172"/>
+  <path d="M294 96 L304 110 M304 110 L294 124 M294 124 L304 138 M304 138 L294 152 M294 152 L304 166" stroke-width="0.7"/>
+  <path d="M494 96 L504 110 M504 110 L494 124 M494 124 L504 138 M504 138 L494 152 M494 152 L504 166" stroke-width="0.7"/>
+  <rect x="336" y="92" width="126" height="62" stroke="#0E9A92" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <path d="M280 172 H518 V186 H280 Z"/>
+  <path d="M300 186 V194 M498 186 V194 M399 186 V194" stroke-width="1"/>
+
+  <!-- 03 · STAND punto de venta -->
+  <path d="M44 238 H152 V290 H44 Z" stroke-dasharray="5 3"/>
+  <path d="M36 290 H160 V318 H36 Z"/>
+  <path d="M36 296 H160" stroke-width="0.7"/>
+  <rect x="70" y="250" width="56" height="28" stroke="#0E9A92" stroke-width="1.2" stroke-dasharray="4 3"/>
+
+  <!-- 04 · CARPA de sampling -->
+  <path d="M196 250 L240 226 L284 250 Z"/>
+  <path d="M196 250 Q207 258 218 250 Q229 258 240 250 Q251 258 262 250 Q273 258 284 250" stroke-width="1"/>
+  <path d="M200 252 V316 M280 252 V316"/>
+  <path d="M212 290 H268 V316 H212 Z"/>
+  <circle cx="226" cy="284" r="4.5" stroke-width="1"/><circle cx="240" cy="284" r="4.5" stroke-width="1"/><circle cx="254" cy="284" r="4.5" stroke-width="1"/>
+</g>
+
+<!-- rótulos técnicos -->
+<g font-family="Source Code Pro" font-weight="700" font-size="7" letter-spacing="1.2" fill="#0A0B0A">
+  <text x="34" y="78">01 · ROAD SHOW</text>
+  <text x="280" y="58">02 · ESCENARIO / ACTIVACIÓN</text>
+  <text x="36" y="230">03 · STAND PUNTO DE VENTA</text>
+  <text x="196" y="218">04 · SAMPLING</text>
+</g>
+<text x="125" y="196" text-anchor="middle" font-family="Source Code Pro" font-weight="500" font-size="7" fill="#6F7270">¿? m · LOS KM QUE HAGAN FALTA</text>
+
+<!-- anotaciones a mano -->
+<g font-family="Caveat" font-weight="700" fill="#0E9A92">
+  <text x="103" y="126" text-anchor="middle" font-size="17">tu marca aquí</text>
+  <text x="399" y="131" text-anchor="middle" font-size="30">¿?</text>
+  <text x="98" y="269" text-anchor="middle" font-size="13">tu marca</text>
+</g>
+<g font-family="Caveat" font-weight="700" fill="#0A0B0A">
+  <text x="290" y="214" font-size="14">¿Esto se puede hacer?</text>
+</g>
+<path d="M330 201 C 338 196, 346 194, 352 190" fill="none" stroke="#0A0B0A" stroke-width="1.3" stroke-linecap="round"/>
+<path d="M346 188 L353 189 L351 196" fill="none" stroke="#0A0B0A" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="300" y="234" font-family="Caveat" font-weight="700" font-size="15" fill="#E21818">→ ¡sí!</text>
+
+<!-- cajetín -->
+<g font-family="Source Code Pro" font-size="6.6" fill="#0A0B0A">
+  <rect x="384" y="250" width="140" height="70" fill="#FFFFFF" stroke="#0A0B0A" stroke-width="1.2"/>
+  <path d="M384 264 H524 M384 278 H524 M384 292 H524 M384 306 H524" stroke="#0A0B0A" stroke-width="0.6"/>
+  <text x="390" y="260" font-weight="700" letter-spacing="0.8">PLANO Nº 2027-001</text>
+  <text x="390" y="274"><tspan fill="#6F7270">PROYECTO:</tspan> <tspan font-weight="700">POR DEFINIR</tspan></text>
+  <text x="390" y="288"><tspan fill="#6F7270">CLIENTE:</tspan> <tspan font-weight="700">VOSOTROS</tspan></text>
+  <text x="390" y="302"><tspan fill="#6F7270">ESCALA:</tspan> <tspan font-weight="700">LA QUE HAGA FALTA</tspan></text>
+  <text x="390" y="316"><tspan fill="#6F7270">REDACTA:</tspan> <tspan font-weight="700">PUBLIFILMS</tspan></text>
+</g>
+
+<!-- sello -->
+<g filter="url(#grunge)" transform="rotate(-8 468 220)" fill="#FE0101">
+  <rect x="412" y="204" width="112" height="32" rx="4" fill="none" stroke="#FE0101" stroke-width="2.6"/>
+  <text x="468" y="217" text-anchor="middle" font-family="Source Code Pro" font-weight="700" font-size="7" letter-spacing="1.6">PENDIENTE DE</text>
+  <text x="468" y="231" text-anchor="middle" font-family="Bricolage Grotesque" font-weight="800" font-size="13" letter-spacing="1.2">BRIEFING</text>
+</g>
+</svg>
+</body></html>
